@@ -1,5 +1,15 @@
-.venv/          # the private toolbox, never commit it
-__pycache__/    # Python's compiled cache files
-.env            # secrets live here later, never commit
-data/raw/       # big raw datasets; we commit a download script instead
-.DS_Store       # macOS junk files
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Raw datasets
+data/raw/
+
+# macOS files
+.DS_Store
